@@ -1,4 +1,4 @@
-A project website displaying the works of final-year furniture designers of Malmstens (University of Linköping), as well as the final products created by last-year civil engineering students of mechanical engineering, and design and product development. 
+This is the source HTML, CSS and JS for a project website displaying the works of final-year furniture designers of Malmstens (University of Linköping, LiU), as well as the final products created by last-year civil engineering students of mechanical engineering, and design and product development at LiU. 
 
 The website is available at: [https://somethingborrowed2022.se/](https://somethingborrowed2022.se/)
 
